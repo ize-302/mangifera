@@ -20,6 +20,11 @@ git pull
   bubble shows or the record menu is open, and is freed after, so it no
   longer sits in memory the rest of the time.
 
+### Fixed
+
+- Remove `drag_tile_small` from mango's config. Mango removed the option, so
+  leaving it in caused config validation and reloads to fail.
+
 ## [0.15.1] - 2026-11-22
 
 ### Fixed
