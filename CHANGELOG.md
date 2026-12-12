@@ -14,6 +14,8 @@ git pull
 
 ## [Unreleased]
 
+## [0.15.2] - 2026-12-12
+
 ### Changed
 
 - The webcam bubble's camera code (Qt Multimedia) only loads while the
@@ -401,7 +403,8 @@ First release.
 - `uninstall.sh` undoes only what the installer changed and restores
   backed-up files.
 
-[Unreleased]: https://github.com/ize-302/mangifera/compare/v0.15.1...HEAD
+[Unreleased]: https://github.com/ize-302/mangifera/compare/v0.15.2...HEAD
+[0.15.2]: https://github.com/ize-302/mangifera/releases/tag/v0.15.2
 [0.15.1]: https://github.com/ize-302/mangifera/releases/tag/v0.15.1
 [0.15.0]: https://github.com/ize-302/mangifera/releases/tag/v0.15.0
 [0.14.0]: https://github.com/ize-302/mangifera/releases/tag/v0.14.0
